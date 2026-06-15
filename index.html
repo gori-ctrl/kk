@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>コマンド移動ゲーム</title>
+</head>
+<body>
+    <h2>ダンジョン探索</h2>
+    <p id="status">あなたは現在【入口】にいます。</p>
+    
+    <!-- 移動コマンドのボタン -->
+    <button onclick="move('北')">北へ進む</button>
+    <button onclick="move('南')">南へ進む</button>
+
+    <script>
+        function move(direction) {
+            const status = document.getElementById('status');
+            if (direction === '北') {
+                status.innerText = "北に進んだ。宝箱を見つけた！";
+            } else if (direction === '南') {
+                status.innerText = "南に進んだ。行き止まりだ。";
+            }
+        }
+    </script>
+</body>
+</html>
